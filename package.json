@@ -1,0 +1,26 @@
+{
+  "name": "btcwallet",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RonaldoSMelo/BTCWALLET.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RonaldoSMelo/BTCWALLET/issues"
+  },
+  "homepage": "https://github.com/RonaldoSMelo/BTCWALLET#readme",
+  "description": "",
+  "dependencies": {
+    "bip32": "^5.0.0",
+    "bip39": "^3.1.0",
+    "bitcoinjs-lib": "^7.0.0",
+    "tiny-secp256k1": "^2.2.4"
+  }
+}
